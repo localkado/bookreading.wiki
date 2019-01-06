@@ -1,1 +1,10 @@
-Welcome to the bookreading wiki!
+# 書籍読書の備忘録
+* 個人的に印象に残った部分をメモとして書き留めておく
+
+## 技術書籍
+* 
+
+## ビジネス書
+* 達人プログラマー
+    * https://shop.ohmsha.co.jp/shopdetail/000000004729/
+
